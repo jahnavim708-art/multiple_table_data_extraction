@@ -1,6 +1,6 @@
 import pdfplumber
-from app.utils.text_cleaner import clean_text
-from app.utils.key_value_extractor import extract_kv_from_line
+from utils.text_cleaner import clean_text
+from utils.key_value_extractor import extract_kv_from_line
 
 
 def process_pdf(pdf_path: str):
