@@ -1,22 +1,22 @@
 import cv2
 
-from app.pdf_table_extractor.pdf_loader import (
+from pdf_table_extractor.pdf_loader import (
     PDFLoader
 )
 
-from app.pdf_table_extractor.table_detector import (
+from pdf_table_extractor.table_detector import (
     TableDetector
 )
 
-from app.pdf_table_extractor.ocr_engine import (
+from pdf_table_extractor.ocr_engine import (
     OCREngine
 )
 
-from app.pdf_table_extractor.table_reconstructor import (
+from pdf_table_extractor.table_reconstructor import (
     TableReconstructor
 )
 
-from app.pdf_table_extractor.json_exporter import (
+from pdf_table_extractor.json_exporter import (
     JSONExporter
 )
 
