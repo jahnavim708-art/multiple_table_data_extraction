@@ -3,9 +3,10 @@ import base64
 import tempfile
 import os
 import numpy as np
+import uvicorn
 
-from app.models import PDFRequest
-from app.utils.hybrid_pdf_processor import process_hybrid_pdf
+from models import PDFRequest
+from utils.hybrid_pdf_processor import process_hybrid_pdf
 
 app = FastAPI()
 
@@ -65,3 +66,14 @@ async def pdf_to_csv(request: PDFRequest):
             status_code=500,
             detail=str(e)
         )
+        
+# ============================
+# UVICORN ENTRY POINT
+# ============================
+if __name__ == "__main__":
+    uvicorn.run(
+        "main:app",
+        host="0.0.0.0",
+        port=8008,
+        reload=True
+    )
